@@ -1,1 +1,0 @@
-(c) Minh Thang @thangved
